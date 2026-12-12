@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Avito.ma — снимок выдачи",
+  "version": "1.0.0",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
